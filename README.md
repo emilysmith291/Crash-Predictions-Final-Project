@@ -1,4 +1,4 @@
-# Crhsr (D5 frontend)
+# Crshr (D5 frontend)
 
 Next.js site that calls the live Modal API
 (`https://emilysmith291--crash-severity-api-web.us-east.modal.run`) to estimate the chance

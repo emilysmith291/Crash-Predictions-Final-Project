@@ -161,7 +161,8 @@ export default function Home() {
       <motion.header {...fadeIn(0)}>
         <div className="max-w-3xl">
           <p className="text-sm font-medium text-primary">DTSC 3602 · Group 3</p>
-          <h1 className="mt-1 font-brand text-5xl font-extrabold italic leading-none tracking-tight sm:text-6xl">Crhsr</h1>
+          <h1 className="mt-3 font-brand text-5xl font-extrabold italic leading-[0.9] tracking-tight sm:text-6xl">Crshr</h1>
+          <p className="mt-2 text-lg font-semibold tracking-tight sm:text-xl">Crash severity estimator</p>
           <p className="mt-3 text-base text-muted-foreground">
             Describe a vehicle in a crash and see the estimated chance that someone in it is killed or
             seriously injured. The model learned from about 353,000 vehicles in police-reported crashes

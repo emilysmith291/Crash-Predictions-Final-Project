@@ -3,11 +3,11 @@ import { Inter, Overpass } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
-// Road-sign typeface (based on Highway Gothic), used for the Crhsr wordmark.
+// Road-sign typeface (based on Highway Gothic), used for the Crshr wordmark.
 const overpass = Overpass({ variable: "--font-overpass", subsets: ["latin"], weight: "800", style: "italic" });
 
 export const metadata: Metadata = {
-  title: "Crhsr",
+  title: "Crshr",
   description:
     "Estimate the chance that a vehicle in a reported crash has an occupant killed or seriously injured, from NHTSA CRSS 2020-2024.",
 };
