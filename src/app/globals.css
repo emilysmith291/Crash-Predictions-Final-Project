@@ -9,6 +9,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-inter);
   --font-heading: var(--font-inter);
+  --font-brand: var(--font-overpass);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
