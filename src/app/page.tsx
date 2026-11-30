@@ -11,6 +11,7 @@ import { DrivingLoader, RoadScene } from "@/components/road";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { API_URL, ApiError, getOptions, predict, type CrashInput, type Options, type Prediction } from "@/lib/api";
+import { playCrash } from "@/lib/sound";
 import { FIELD_LABELS, hourLabel, MONTHS, optionLabel, PRESETS, SPEED_LIMITS, whatIfs } from "@/lib/labels";
 
 const NOT_WITH_VEHICLE = "not_with_moving_vehicle";
@@ -160,7 +161,7 @@ export default function Home() {
       <motion.header {...fadeIn(0)}>
         <div className="max-w-3xl">
           <p className="text-sm font-medium text-primary">DTSC 3602 · Group 3</p>
-          <h1 className="mt-1 text-3xl font-semibold tracking-tight sm:text-4xl">Crash Severity Estimator</h1>
+          <h1 className="mt-1 text-3xl font-semibold tracking-tight sm:text-4xl">Crhsr</h1>
           <p className="mt-3 text-base text-muted-foreground">
             Describe a vehicle in a crash and see the estimated chance that someone in it is killed or
             seriously injured. The model learned from about 353,000 vehicles in police-reported crashes
@@ -202,7 +203,7 @@ export default function Home() {
         {/* Form ------------------------------------------------------------------ */}
         <form
           className="rounded-xl border border-border bg-card p-5 sm:p-6"
-          onSubmit={(e) => { e.preventDefault(); if (canSubmit) runPrediction(); }}
+          onSubmit={(e) => { e.preventDefault(); if (canSubmit) { playCrash(); runPrediction(); } }}
         >
           {optionsLoading && !options ? (
             <div className="grid gap-4 sm:grid-cols-2">

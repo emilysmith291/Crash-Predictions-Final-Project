@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Crash Severity Estimator",
+  title: "Crhsr",
   description:
     "Estimate the chance that a vehicle in a reported crash has an occupant killed or seriously injured, from NHTSA CRSS 2020-2024.",
 };
